@@ -1,0 +1,155 @@
+.panel {
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  background: #fafafa;
+}
+
+.staleBanner {
+  background: #fef3c7;
+  color: #92400e;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.evaluation {
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.evalTitle {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  color: #374151;
+}
+
+.metrics {
+  display: flex;
+  gap: 24px;
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.metricLabel {
+  font-size: 12px;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.metricValue {
+  font-size: 20px;
+  font-weight: 600;
+  color: #6366f1;
+}
+
+.comments {
+  margin: 8px 0 0 0;
+  padding-left: 20px;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.suggestionsTitle {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  color: #374151;
+}
+
+.hint {
+  margin: 0 0 12px 0;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item {
+  padding: 12px;
+  border: 2px solid #e5e7eb;
+  border-radius: 6px;
+  background: white;
+  transition: border-color 0.15s;
+}
+
+.focused {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
+
+.approved {
+  border-color: #22c55e;
+  background: #f0fdf4;
+}
+
+.rejected {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.original,
+.proposed,
+.rationale {
+  font-size: 14px;
+  margin-bottom: 4px;
+  line-height: 1.5;
+}
+
+.label {
+  font-weight: 600;
+  color: #374151;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.btn {
+  padding: 4px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  background: white;
+  transition: all 0.15s;
+}
+
+.btn:hover {
+  background: #f3f4f6;
+}
+
+.approveBtn.active {
+  background: #22c55e;
+  color: white;
+  border-color: #22c55e;
+}
+
+.rejectBtn.active {
+  background: #ef4444;
+  color: white;
+  border-color: #ef4444;
+}
+
+.decisionBadge {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
